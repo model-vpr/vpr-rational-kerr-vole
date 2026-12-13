@@ -1,4 +1,5 @@
 # VPR-Rational-Kerr & VOLE-in-the-Head Signature Prototype (`v1.0`)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25161438.svg)](https://doi.org/10.5281/zenodo.25161438)
 
 **VPR-Rational-Kerr** is an optics-inspired Arithmetization-Oriented (AO) permutation and feed-forward one-way function over $\mathbb{F}_Q[i] = \mathbb{F}_Q[X]/(X^2 + 1) \cong \mathbb{F}_{Q^2}$ for the Mersenne prime $Q = 2^{61} - 1 \equiv 3 \pmod 4$, paired with a compact Fiat–Shamir signature scheme built via **VOLE-in-the-Head** over $\mathbb{F}_{Q^3} = \mathbb{F}_Q[Y]/(Y^3 - 5)$.
 
